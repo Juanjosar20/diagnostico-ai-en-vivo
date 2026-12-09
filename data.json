@@ -1,6 +1,6 @@
 {
  "total": {
-  "n": 127,
+  "n": 128,
   "inscritos": 1556,
   "mit": {
    "1": 28,
@@ -18,13 +18,13 @@
    {
     "nivel": 2,
     "nombre": "Pilotos",
-    "sala": 46,
+    "sala": 47,
     "mit": 34
    },
    {
     "nivel": 3,
     "nombre": "Escalar",
-    "sala": 20,
+    "sala": 19,
     "mit": 31
    },
    {
@@ -40,7 +40,7 @@
    {
     "id": "lid",
     "nombre": "Liderazgo",
-    "promedio": 2.1,
+    "promedio": 2.2,
     "floja": false,
     "fuerte": false
    },
@@ -81,7 +81,7 @@
    }
   ],
   "eslabon": {
-   "pct": 61,
+   "pct": 62,
    "bajaron_pct": 0
   },
   "frases": [
@@ -580,5 +580,5 @@
   }
  ],
  "inscritos": 1556,
- "actualizado": "2026-11-27T13:05:18Z"
+ "actualizado": "2026-12-09T11:30:30Z"
 }
